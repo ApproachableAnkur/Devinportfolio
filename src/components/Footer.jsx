@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaEnvelope, FaArrowUp } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaPhoneAlt, FaArrowUp } from 'react-icons/fa';
 import { navLinks, profile, socialLinks } from '../data/portfolio';
 import './Footer.css';
 
@@ -32,6 +32,9 @@ export default function Footer() {
           </a>
           <a href={`mailto:${socialLinks.email}`} aria-label="Email" className="social-icon">
             <FaEnvelope />
+          </a>
+          <a href={`tel:${socialLinks.phone.replace(/[^+\d]/g, '')}`} aria-label="Phone" className="social-icon">
+            <FaPhoneAlt />
           </a>
         </div>
       </div>

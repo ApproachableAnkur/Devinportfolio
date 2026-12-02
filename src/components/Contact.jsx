@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { FaEnvelope, FaLinkedin, FaGithub, FaPaperPlane, FaCheckCircle, FaExclamationCircle } from 'react-icons/fa';
-import { socialLinks } from '../data/portfolio';
+import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaLinkedin, FaGithub, FaPaperPlane, FaCheckCircle, FaExclamationCircle } from 'react-icons/fa';
+import { profile, socialLinks } from '../data/portfolio';
 import { submitContactForm, isContactIntegrationEnabled } from '../services/contactService';
 import SectionHeading from './SectionHeading';
 import Reveal from './Reveal';
@@ -97,6 +97,15 @@ export default function Contact() {
                 </a>
               </li>
               <li>
+                <a href={`tel:${socialLinks.phone.replace(/[^+\d]/g, '')}`} className="contact__channel">
+                  <span className="icon-badge"><FaPhoneAlt /></span>
+                  <span>
+                    <small>Phone</small>
+                    {socialLinks.phone}
+                  </span>
+                </a>
+              </li>
+              <li>
                 <a href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="contact__channel">
                   <span className="icon-badge"><FaLinkedin /></span>
                   <span>
@@ -113,6 +122,15 @@ export default function Contact() {
                     View my repositories
                   </span>
                 </a>
+              </li>
+              <li>
+                <div className="contact__channel contact__channel--static">
+                  <span className="icon-badge"><FaMapMarkerAlt /></span>
+                  <span>
+                    <small>Location</small>
+                    {profile.location}
+                  </span>
+                </div>
               </li>
             </ul>
           </Reveal>

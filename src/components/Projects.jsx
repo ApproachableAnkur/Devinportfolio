@@ -54,7 +54,7 @@ export default function Projects() {
                 </ul>
 
                 <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn btn--ghost project-card__cta">
-                  <FaGithub /> View Repository
+                  <FaGithub /> View on GitHub
                 </a>
               </Reveal>
             );

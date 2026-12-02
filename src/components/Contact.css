@@ -41,6 +41,10 @@
   transform: translateX(4px);
 }
 
+.contact__channel--static:hover {
+  transform: none;
+}
+
 .contact__channel small {
   display: block;
   font-size: 0.78rem;

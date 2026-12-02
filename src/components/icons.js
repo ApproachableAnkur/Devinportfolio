@@ -12,6 +12,8 @@ import {
   FaCogs,
   FaCodeBranch,
   FaExchangeAlt,
+  FaAws,
+  FaCloud,
 } from 'react-icons/fa';
 import {
   SiJavascript,
@@ -26,6 +28,7 @@ import {
   SiJenkins,
   SiGit,
   SiGithub,
+  SiKubernetes,
 } from 'react-icons/si';
 import { TbApi, TbSql } from 'react-icons/tb';
 
@@ -60,6 +63,9 @@ export const iconMap = {
   cogs: FaCogs,
   branch: FaCodeBranch,
   convert: FaExchangeAlt,
+  kubernetes: SiKubernetes,
+  aws: FaAws,
+  cloud: FaCloud,
 };
 
 export function getIcon(key) {

@@ -7,7 +7,7 @@ Dark navy theme, smooth scroll-reveal animations, and a contact form ready for G
 
 - Sections: Home, About, Technical Skills, Experience timeline, Projects, Contact, Footer
 - Fully responsive (desktop, tablet, mobile) with a slide-in mobile menu
-- Illustrated avatar (easy to replace with your own photo)
+- Hero photo (swap via one setting; an illustrated avatar is also included)
 - Contact form with client-side validation and a spam honeypot
 - Optional Google Sheets storage via Google Apps Script (no secrets in the frontend)
 - SEO meta tags, Open Graph tags and SVG favicon
@@ -32,9 +32,10 @@ npm run preview   # preview the production build locally
 
 ```
 ├── public/
-│   ├── avatar.svg                 # Hero avatar (replace with your photo)
+│   ├── profile.jpg                # Hero photo
+│   ├── avatar.svg                 # Illustrated avatar (alternative to the photo)
 │   ├── favicon.svg
-│   └── Ankur_Gupta_Resume.pdf     # Placeholder — replace with your resume
+│   └── Ankur_Gupta_Resume.pdf     # Resume served by "Download Resume"
 ├── src/
 │   ├── components/                # Reusable UI components + their CSS files
 │   ├── data/portfolio.js          # ALL editable content lives here
@@ -60,17 +61,18 @@ Edit **`src/data/portfolio.js`** — no component changes needed. Values in `[sq
 | GitHub, LinkedIn, Email | `socialLinks` |
 | About summary & highlights | `about` |
 | Skills | `skillCategories` |
-| Job titles, dates, responsibilities | `experience` |
+| Job titles, dates, projects, responsibilities | `experience` |
+| Education, certifications, languages | `education`, `certifications`, `languages` |
 | Project descriptions & GitHub links | `projects` |
 
-### Replace the avatar with your photo
+### Change the hero photo
 
-1. Add your photo to `public/` (e.g. `public/profile.jpg`, square, at least 400×400).
-2. Set `profile.avatar` to `'/profile.jpg'` in `src/data/portfolio.js`.
+1. Add a square image (at least 400×400) to `public/`, e.g. `public/profile.jpg`.
+2. Set `profile.avatar` in `src/data/portfolio.js` to its path. Use `'/avatar.svg'` for the illustrated avatar.
 
-### Add your resume
+### Update the resume
 
-Replace `public/Ankur_Gupta_Resume.pdf` with your resume using the same file name
+Replace `public/Ankur_Gupta_Resume.pdf` with the new version using the same file name
 (or change `profile.resumeUrl` / `profile.resumeFileName`).
 
 ## Contact Form & Google Sheets (optional)

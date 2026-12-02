@@ -91,6 +91,40 @@
   color: var(--color-accent);
 }
 
+.timeline__project {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.timeline__project svg {
+  flex-shrink: 0;
+  margin-top: 0.3rem;
+  color: var(--color-accent-2);
+}
+
+.timeline__tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.timeline__tech li {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  color: var(--color-accent);
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
 @media (max-width: 860px) {
   .timeline::before {
     left: 21px;
