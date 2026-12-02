@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="avatarTitle">
+  <title id="avatarTitle">Illustrated avatar of a professional male QA engineer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0b1225"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2a44"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1c27d"/>
+      <stop offset="1" stop-color="#e0a96d"/>
+    </linearGradient>
+    <linearGradient id="tie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <clipPath id="circle"><circle cx="200" cy="200" r="200"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="400" height="400" fill="url(#bg)"/>
+    <circle cx="320" cy="80" r="90" fill="#38bdf8" opacity="0.08"/>
+    <circle cx="60" cy="330" r="110" fill="#6366f1" opacity="0.10"/>
+
+    <!-- Body / suit -->
+    <path d="M60 400 C 70 320, 120 290, 200 285 C 280 290, 330 320, 340 400 Z" fill="url(#suit)"/>
+    <!-- Shirt -->
+    <path d="M165 288 L200 350 L235 288 C 222 284, 178 284, 165 288 Z" fill="#f8fafc"/>
+    <!-- Tie -->
+    <path d="M192 300 L208 300 L213 312 L206 320 L214 372 L200 388 L186 372 L194 320 L187 312 Z" fill="url(#tie)"/>
+    <!-- Lapels -->
+    <path d="M165 288 L200 350 L178 340 L150 300 Z" fill="#26324f"/>
+    <path d="M235 288 L200 350 L222 340 L250 300 Z" fill="#26324f"/>
+    <!-- Neck -->
+    <path d="M176 240 L176 292 C 188 302, 212 302, 224 292 L224 240 Z" fill="#d99a5f"/>
+
+    <!-- Ears -->
+    <ellipse cx="132" cy="178" rx="13" ry="20" fill="url(#skin)"/>
+    <ellipse cx="268" cy="178" rx="13" ry="20" fill="url(#skin)"/>
+    <!-- Head -->
+    <path d="M200 92 C 250 92, 268 128, 268 172 C 268 222, 240 262, 200 262 C 160 262, 132 222, 132 172 C 132 128, 150 92, 200 92 Z" fill="url(#skin)"/>
+    <!-- Hair -->
+    <path d="M132 168 C 126 112, 160 78, 206 80 C 248 82, 276 108, 270 166 C 262 140, 252 126, 236 120 C 214 128, 178 126, 156 118 C 144 130, 138 146, 132 168 Z" fill="#1f1611"/>
+    <path d="M156 118 C 176 104, 214 100, 238 120 C 214 112, 182 112, 156 118 Z" fill="#2b1f17"/>
+
+    <!-- Eyebrows -->
+    <path d="M158 156 C 168 149, 182 149, 190 154" stroke="#1f1611" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M210 154 C 218 149, 232 149, 242 156" stroke="#1f1611" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- Glasses -->
+    <rect x="152" y="164" width="42" height="30" rx="10" fill="#bae6fd" fill-opacity="0.18" stroke="#0f172a" stroke-width="4"/>
+    <rect x="206" y="164" width="42" height="30" rx="10" fill="#bae6fd" fill-opacity="0.18" stroke="#0f172a" stroke-width="4"/>
+    <path d="M194 176 C 198 172, 202 172, 206 176" stroke="#0f172a" stroke-width="4" fill="none"/>
+    <!-- Eyes -->
+    <circle cx="173" cy="179" r="5" fill="#1f1611"/>
+    <circle cx="227" cy="179" r="5" fill="#1f1611"/>
+    <circle cx="175" cy="177" r="1.6" fill="#fff"/>
+    <circle cx="229" cy="177" r="1.6" fill="#fff"/>
+    <!-- Nose -->
+    <path d="M200 186 C 197 200, 194 208, 200 212 C 203 213, 206 212, 207 210" stroke="#c98a52" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <!-- Smile -->
+    <path d="M178 226 C 190 238, 210 238, 222 226" stroke="#8a4b2a" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <!-- Light beard shadow -->
+    <path d="M150 210 C 160 252, 240 252, 250 210 C 244 240, 226 258, 200 258 C 174 258, 156 240, 150 210 Z" fill="#1f1611" opacity="0.12"/>
+  </g>
+</svg>
