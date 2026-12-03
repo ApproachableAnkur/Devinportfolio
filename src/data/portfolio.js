@@ -164,19 +164,16 @@ export const experience = [
   {
     company: 'Cognizant',
     role: '[Your Job Title]',
-    duration: '[Start Month Year] \u2013 [End Month Year / Present]',
-    location: '[Location]',
+    duration: '6 Nov 2026 \u2013 Present',
+    location: '',
     project: '',
     tech: [],
-    responsibilities: [
-      '[Add a key responsibility or project you worked on]',
-      '[Add a key achievement, tool or technology you used]',
-    ],
+    responsibilities: [],
   },
   {
     company: 'FutureSoft India Pvt. Ltd.',
     role: 'Testing & Quality Executive',
-    duration: 'Sep 2025 \u2013 Present',
+    duration: '22 Sep 2025 \u2013 31 Oct 2026',
     location: '',
     project: 'AI-Driven Test Automation Platform',
     tech: ['Java', 'Selenium WebDriver', 'Mabl AI', 'Katalon Studio', 'Git', 'Jenkins', 'SQL', 'MCP Servers'],
