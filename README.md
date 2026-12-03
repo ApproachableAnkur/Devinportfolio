@@ -75,6 +75,15 @@ Edit **`src/data/portfolio.js`** — no component changes needed. Values in `[sq
 Replace `public/Ankur_Gupta_Resume.pdf` with the new version using the same file name
 (or change `profile.resumeUrl` / `profile.resumeFileName`).
 
+The PDF is generated from `resume/resume.html`. Edit that file, then regenerate the PDF:
+
+```bash
+cd resume
+google-chrome --headless --no-pdf-header-footer --print-to-pdf=../public/Ankur_Gupta_Resume.pdf resume.html
+```
+
+Keep the experience section in sync with `src/data/portfolio.js`.
+
 ## Contact Form & Google Sheets (optional)
 
 Without configuration the form runs in **demo mode**: it validates input and shows a success message, but sends nothing.

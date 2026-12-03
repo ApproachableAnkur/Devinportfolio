@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Ankur Gupta - Resume</title>
+<!--
+  Source of public/Ankur_Gupta_Resume.pdf. After editing, regenerate the PDF with:
+  google-chrome --headless --no-pdf-header-footer --print-to-pdf=../public/Ankur_Gupta_Resume.pdf resume.html
+-->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #323b4c; --side: #e7e7e7; --line: #8a93a3; }
+  html, body { width: 210mm; height: 297mm; }
+  body { font-family: 'Lato', Arial, sans-serif; color: var(--ink); font-size: 7.9pt; line-height: 1.38;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { position: relative; width: 210mm; height: 297mm; overflow: hidden; background: #fdfdfd;
+          display: grid; grid-template-columns: 69mm 1fr; grid-template-rows: 47mm 1fr; }
+  .band { grid-column: 1 / 3; grid-row: 1; background: var(--ink); }
+  .side { grid-column: 1; grid-row: 1 / 3; background: var(--side); margin-top: 47mm; padding: 34mm 6mm 6mm 7mm; }
+  .photo { position: absolute; left: 7mm; top: 7mm; width: 46mm; height: 54mm; border: 2.2mm solid #fff;
+           background: #fff; object-fit: cover; object-position: center 20%; }
+  .head { position: absolute; left: 78mm; top: 9mm; right: 8mm; color: #fdfdfd; }
+  .head h1 { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 26pt; letter-spacing: 0.5pt; line-height: 1.1; }
+  .head p { font-family: 'Montserrat', sans-serif; font-size: 10.6pt; margin-top: 2mm; line-height: 1.35; }
+  .main { grid-column: 2; grid-row: 2; padding: 5mm 8mm 0 9mm; }
+
+  h2 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12.5pt; letter-spacing: 3pt;
+       text-transform: uppercase; color: var(--ink); }
+  .side h2 { border-bottom: 1.4pt solid var(--ink); padding-bottom: 1.2mm; margin: 6mm 0 3mm; }
+  .side h2:first-child { margin-top: 0; }
+  .contact li { display: flex; align-items: flex-start; gap: 2.5mm; margin-bottom: 2.4mm; list-style: none; font-size: 8pt; word-break: break-all; }
+  .contact svg { width: 3.4mm; height: 3.4mm; flex-shrink: 0; margin-top: 0.3mm; fill: var(--ink); }
+  .skills { padding-left: 5mm; font-size: 8.6pt; }
+  .skills li { margin-bottom: 1.3mm; }
+  .cert { font-weight: 700; font-size: 9pt; line-height: 1.4; }
+  .langs { font-size: 8.6pt; }
+
+  .sec-title { display: flex; align-items: center; gap: 3mm; margin-bottom: 2.5mm; }
+  .sec-title .ic { width: 7mm; height: 7mm; background: var(--ink); display: grid; place-items: center; flex-shrink: 0; }
+  .sec-title .ic svg { width: 4mm; height: 4mm; fill: #fff; }
+  .rule { flex: 1; height: 1.2pt; background: var(--ink); align-self: flex-end; margin-bottom: 1mm; }
+  .profile { text-align: justify; font-weight: 700; font-size: 7.7pt; margin: 0 0 4mm 10mm; }
+
+  .timeline { position: relative; margin-left: 3.5mm; padding-left: 6.5mm; border-left: 1pt solid var(--line); }
+  .job { position: relative; margin-bottom: 3mm; }
+  .job::before { content: ''; position: absolute; left: -8.6mm; top: 1.2mm; width: 2.6mm; height: 2.6mm; border-radius: 50%;
+                 background: #fff; border: 1pt solid var(--line); }
+  .job-top { display: flex; justify-content: space-between; gap: 4mm; }
+  .company { font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 10.4pt; }
+  .role { font-size: 8.6pt; margin-top: 0.3mm; }
+  .date { font-size: 8.6pt; white-space: nowrap; text-align: right; }
+  .proj { font-weight: 700; font-size: 7.7pt; margin-top: 1mm; }
+  .desc { text-align: justify; font-size: 7.7pt; margin-top: 0.6mm; }
+  .desc b { font-weight: 700; }
+  .edu { margin-top: 2mm; }
+  .edu .job-top { margin-top: 1.5mm; }
+  .edu .degree { font-size: 9.6pt; }
+  .edu .degree b { font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="band"></div>
+  <img class="photo" src="photo.jpg" alt="Ankur Gupta" />
+  <div class="head">
+    <h1>ANKUR GUPTA</h1>
+    <p>Testing &amp; Quality Executive | Java | Selenium | AI Test Automation | Docker | Kubernetes | MCP Server Developer</p>
+  </div>
+
+  <aside class="side">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li><svg viewBox="0 0 512 512"><path d="M497.4 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.7 370.7 0 0 1 130.6 204.1l60.6-49.6a23.9 23.9 0 0 0 6.9-28l-48-112A24.2 24.2 0 0 0 122.6.6l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.3 24.3 0 0 0-14-27.6z"/></svg>+91-9719033449</li>
+      <li><svg viewBox="0 0 512 512"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"/></svg>ankur.p.gupta1989@gmail.com</li>
+      <li><svg viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></svg>github.com/ApproachableAnkur</li>
+      <li><svg viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>linkedin.com/in/ankur-gupta-6a170a1a2</li>
+      <li><svg viewBox="0 0 384 512"><path d="M172.3 501.7C27 291 0 269.4 0 192 0 86 86 0 192 0s192 86 192 192c0 77.4-27 99-172.3 309.7a24 24 0 0 1-39.4 0zM192 272a80 80 0 1 0 0-160 80 80 0 0 0 0 160z"/></svg>Noida, India</li>
+    </ul>
+
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>Java</li>
+      <li>Selenium WebDriver</li>
+      <li>Kubernetes</li>
+      <li>Jenkins</li>
+      <li>Docker / Containers</li>
+      <li>Git &amp; GitHub</li>
+      <li>AWS</li>
+      <li>SQL</li>
+      <li>MCP Server</li>
+    </ul>
+
+    <h2>Certifications</h2>
+    <p class="cert">AWS Certified Cloud Practitioner (CLF-C02)<br />(06/2025 - Present)</p>
+
+    <h2>Languages</h2>
+    <p class="langs">English (Fluent)<br />Hindi (Fluent)</p>
+  </aside>
+
+  <main class="main">
+    <div class="sec-title">
+      <span class="ic"><svg viewBox="0 0 448 512"><path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3 0 498.7 13.3 512 29.7 512h388.6c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3h-91.4z"/></svg></span>
+      <h2>Profile</h2><span class="rule"></span>
+    </div>
+    <p class="profile">Results-driven Software Engineer with 5+ years of experience across Java development, DevOps, and Quality Engineering. Currently working at Cognizant; previously a Testing &amp; Quality Executive designing scalable test automation frameworks using Selenium and AI-powered testing platforms including Mabl and Katalon Studio. Experienced in Docker, Kubernetes, Jenkins, Git, and CI/CD pipelines, with hands-on exposure to developing Model Context Protocol (MCP) servers for AI integrations. Passionate about cloud-native technologies, intelligent test automation, and building reliable, high-quality software through modern engineering practices.</p>
+
+    <div class="sec-title">
+      <span class="ic"><svg viewBox="0 0 512 512"><path d="M184 48h144c4.4 0 8 3.6 8 8v40H176V56c0-4.4 3.6-8 8-8zm-56 8v40H64c-35.3 0-64 28.7-64 64v96h512v-96c0-35.3-28.7-64-64-64h-64V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56zm384 232H320v32c0 17.7-14.3 32-32 32h-64c-17.7 0-32-14.3-32-32v-32H0v128c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V288z"/></svg></span>
+      <h2>Work Experience</h2><span class="rule"></span>
+    </div>
+
+    <div class="timeline">
+      <div class="job">
+        <div class="job-top">
+          <div><div class="company">Cognizant</div></div>
+          <div class="date">06/11/2026 - Present</div>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div><div class="company">Futuresoft India Pvt. Ltd.</div><div class="role">Testing &amp; Quality Executive</div></div>
+          <div class="date">22/09/2025 -<br />31/10/2026</div>
+        </div>
+        <p class="proj">Project Title: AI-Driven Test Automation Platform<br />Tools &amp; Technologies: Java, Selenium WebDriver, Mabl AI, Katalon Studio, Git, Jenkins, SQL, MCP Servers</p>
+        <p class="desc">Developed and maintained automated test scripts using Selenium WebDriver with Java for web application testing. Designed AI-powered automation workflows using Mabl and Katalon Studio to improve regression testing efficiency. Supported CI/CD pipelines for automated test execution and collaborated with development teams to ensure software quality. Worked on developing and maintaining Model Context Protocol (MCP) servers to enable AI integrations and intelligent automation workflows. Gained hands-on experience in UI automation, API validation, defect analysis, and Agile testing practices.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div><div class="company">CCG Solutions Pvt. Ltd.</div><div class="role">Software Engineer</div></div>
+          <div class="date">01/04/2025 -<br />18/09/2025</div>
+        </div>
+        <p class="desc"><b>Project Title</b>: Containerized Web Application Deployment <b>Role</b>: DevOps Engineer <b>Tools &amp; Technologies</b>: Docker, Kubernetes, Git <b>Description</b>: Deployed a web application using Docker and Kubernetes, creating Dockerfiles and Kubernetes manifests for scalable orchestration. Supported CI/CD setup to automate builds and deployments. Gained hands-on experience in container lifecycle management and performance monitoring.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div><div class="company">HCL Tech</div><div class="role">Software Engineer</div></div>
+          <div class="date">13/05/2022 -<br />02/04/2024</div>
+        </div>
+        <p class="desc"><b>Project Title</b>: Online Task Manager <b>Role</b>: Java &amp; DevOps Engineer <b>Tools &amp; Technologies</b>: Java, Spring Boot, Docker, Kubernetes, Git, Jenkins <b>Description</b>: Developed backend services using Java and Spring Boot, and containerized the application with Docker for deployment on Kubernetes. Assisted in setting up CI/CD pipelines using Jenkins and managed source control with Git. Collaborated across teams to ensure smooth integration and scalable deployment.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div><div class="company">Interra Systems Pvt. Ltd.</div><div class="role">Trainee</div></div>
+          <div class="date">15/03/2021 -<br />31/03/2022</div>
+        </div>
+        <p class="proj">Project Title: Baton OrionOTT Quality Control System</p>
+        <p class="desc"><b>Role</b>: Trainee – Java &amp; DevOps Engineer <b>Tools &amp; Technologies</b>: Java, Bootstrap, SQL, Shell Scripts, Docker <b>Description</b>: Assisted in developing a media quality control system for OTT platforms using Java and SQL. Supported report generation for video/audio streaming quality. Wrote basic shell scripts for automation and helped containerize the application using Docker for streamlined deployment and testing.</p>
+      </div>
+    </div>
+
+    <div class="edu">
+      <h2>Education</h2>
+      <div class="job-top">
+        <div class="degree"><b>Bachelor of Computer Applications</b><br />Hari Institute of Management, Saharanpur</div>
+        <div class="date">08/2017 - 12/2020</div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
